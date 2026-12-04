@@ -1,4 +1,3 @@
-[about.md](https://github.com/user-attachments/files/35885165/about.md)
 ---
 title: Spot the Fake
 kind: web
